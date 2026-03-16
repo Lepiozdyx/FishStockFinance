@@ -7,7 +7,39 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		CE5F035A2E90173A004E65F1 /* AppsFlyerLib-Static in Frameworks */ = {isa = PBXBuildFile; productRef = CE5F03592E90173A004E65F1 /* AppsFlyerLib-Static */; };
 		CE7115A62E6F181600BFCB5A /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = CE7115A52E6F181600BFCB5A /* LaunchScreen.storyboard */; };
+		FA7F7E512F6887BC006E7E3C /* SalesViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7F7E432F6887BC006E7E3C /* SalesViews.swift */; };
+		FA7F7E522F6887BC006E7E3C /* FeatureViewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7F7E3D2F6887BC006E7E3C /* FeatureViewModels.swift */; };
+		FA7F7E532F6887BC006E7E3C /* NumericTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7F7E452F6887BC006E7E3C /* NumericTextField.swift */; };
+		FA7F7E542F6887BC006E7E3C /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7F7E4F2F6887BC006E7E3C /* GameViewController.swift */; };
+		FA7F7E552F6887BC006E7E3C /* AppRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7F7E262F6887BC006E7E3C /* AppRootView.swift */; };
+		FA7F7E562F6887BC006E7E3C /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7F7E292F6887BC006E7E3C /* NotificationManager.swift */; };
+		FA7F7E572F6887BC006E7E3C /* DomainModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7F7E2D2F6887BC006E7E3C /* DomainModels.swift */; };
+		FA7F7E582F6887BC006E7E3C /* SharedUI.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7F7E462F6887BC006E7E3C /* SharedUI.swift */; };
+		FA7F7E592F6887BC006E7E3C /* PersistenceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7F7E2A2F6887BC006E7E3C /* PersistenceManager.swift */; };
+		FA7F7E5A2F6887BC006E7E3C /* AppContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7F7E252F6887BC006E7E3C /* AppContext.swift */; };
+		FA7F7E5B2F6887BC006E7E3C /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7F7E4E2F6887BC006E7E3C /* GameScene.swift */; };
+		FA7F7E5C2F6887BC006E7E3C /* SoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7F7E2B2F6887BC006E7E3C /* SoundManager.swift */; };
+		FA7F7E5D2F6887BC006E7E3C /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7F7E482F6887BC006E7E3C /* StatisticsView.swift */; };
+		FA7F7E5E2F6887BC006E7E3C /* NotificationsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7F7E412F6887BC006E7E3C /* NotificationsViews.swift */; };
+		FA7F7E5F2F6887BC006E7E3C /* FishStockStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7F7E282F6887BC006E7E3C /* FishStockStore.swift */; };
+		FA7F7E602F6887BC006E7E3C /* FishViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7F7E3F2F6887BC006E7E3C /* FishViews.swift */; };
+		FA7F7E612F6887BC006E7E3C /* Actions.sks in Resources */ = {isa = PBXBuildFile; fileRef = FA7F7E4B2F6887BC006E7E3C /* Actions.sks */; };
+		FA7F7E622F6887BC006E7E3C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FA7F7E4C2F6887BC006E7E3C /* Assets.xcassets */; };
+		FA7F7E632F6887BC006E7E3C /* Unbounded-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FA7F7E332F6887BC006E7E3C /* Unbounded-Light.ttf */; };
+		FA7F7E642F6887BC006E7E3C /* Unbounded-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FA7F7E2F2F6887BC006E7E3C /* Unbounded-Black.ttf */; };
+		FA7F7E652F6887BC006E7E3C /* GameScene.sks in Resources */ = {isa = PBXBuildFile; fileRef = FA7F7E4D2F6887BC006E7E3C /* GameScene.sks */; };
+		FA7F7E662F6887BC006E7E3C /* Unbounded-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FA7F7E352F6887BC006E7E3C /* Unbounded-Regular.ttf */; };
+		FA7F7E672F6887BC006E7E3C /* Unbounded-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FA7F7E302F6887BC006E7E3C /* Unbounded-Bold.ttf */; };
+		FA7F7E682F6887BC006E7E3C /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = FA7F7E392F6887BC006E7E3C /* OFL.txt */; };
+		FA7F7E692F6887BC006E7E3C /* Unbounded-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FA7F7E312F6887BC006E7E3C /* Unbounded-ExtraBold.ttf */; };
+		FA7F7E6A2F6887BC006E7E3C /* Unbounded-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FA7F7E322F6887BC006E7E3C /* Unbounded-ExtraLight.ttf */; };
+		FA7F7E6B2F6887BC006E7E3C /* Unbounded-VariableFont_wght.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FA7F7E3B2F6887BC006E7E3C /* Unbounded-VariableFont_wght.ttf */; };
+		FA7F7E6C2F6887BC006E7E3C /* Unbounded-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FA7F7E362F6887BC006E7E3C /* Unbounded-SemiBold.ttf */; };
+		FA7F7E6D2F6887BC006E7E3C /* button.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = FA7F7E382F6887BC006E7E3C /* button.mp3 */; };
+		FA7F7E6E2F6887BC006E7E3C /* README.txt in Resources */ = {isa = PBXBuildFile; fileRef = FA7F7E3A2F6887BC006E7E3C /* README.txt */; };
+		FA7F7E6F2F6887BC006E7E3C /* Unbounded-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FA7F7E342F6887BC006E7E3C /* Unbounded-Medium.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -27,12 +59,48 @@
 		CE7115342E6F0AB000BFCB5A /* AppTemplate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AppTemplate.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE7115A42E6F181600BFCB5A /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		CEF3187B2E72A659004E27D7 /* UserNotifications.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotifications.framework; path = System/Library/Frameworks/UserNotifications.framework; sourceTree = SDKROOT; };
+		FA7F7E252F6887BC006E7E3C /* AppContext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppContext.swift; sourceTree = "<group>"; };
+		FA7F7E262F6887BC006E7E3C /* AppRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRootView.swift; sourceTree = "<group>"; };
+		FA7F7E282F6887BC006E7E3C /* FishStockStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FishStockStore.swift; sourceTree = "<group>"; };
+		FA7F7E292F6887BC006E7E3C /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		FA7F7E2A2F6887BC006E7E3C /* PersistenceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceManager.swift; sourceTree = "<group>"; };
+		FA7F7E2B2F6887BC006E7E3C /* SoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundManager.swift; sourceTree = "<group>"; };
+		FA7F7E2D2F6887BC006E7E3C /* DomainModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainModels.swift; sourceTree = "<group>"; };
+		FA7F7E2F2F6887BC006E7E3C /* Unbounded-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Unbounded-Black.ttf"; sourceTree = "<group>"; };
+		FA7F7E302F6887BC006E7E3C /* Unbounded-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Unbounded-Bold.ttf"; sourceTree = "<group>"; };
+		FA7F7E312F6887BC006E7E3C /* Unbounded-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Unbounded-ExtraBold.ttf"; sourceTree = "<group>"; };
+		FA7F7E322F6887BC006E7E3C /* Unbounded-ExtraLight.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Unbounded-ExtraLight.ttf"; sourceTree = "<group>"; };
+		FA7F7E332F6887BC006E7E3C /* Unbounded-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Unbounded-Light.ttf"; sourceTree = "<group>"; };
+		FA7F7E342F6887BC006E7E3C /* Unbounded-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Unbounded-Medium.ttf"; sourceTree = "<group>"; };
+		FA7F7E352F6887BC006E7E3C /* Unbounded-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Unbounded-Regular.ttf"; sourceTree = "<group>"; };
+		FA7F7E362F6887BC006E7E3C /* Unbounded-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Unbounded-SemiBold.ttf"; sourceTree = "<group>"; };
+		FA7F7E382F6887BC006E7E3C /* button.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = button.mp3; sourceTree = "<group>"; };
+		FA7F7E392F6887BC006E7E3C /* OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = OFL.txt; sourceTree = "<group>"; };
+		FA7F7E3A2F6887BC006E7E3C /* README.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = README.txt; sourceTree = "<group>"; };
+		FA7F7E3B2F6887BC006E7E3C /* Unbounded-VariableFont_wght.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Unbounded-VariableFont_wght.ttf"; sourceTree = "<group>"; };
+		FA7F7E3D2F6887BC006E7E3C /* FeatureViewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureViewModels.swift; sourceTree = "<group>"; };
+		FA7F7E3F2F6887BC006E7E3C /* FishViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FishViews.swift; sourceTree = "<group>"; };
+		FA7F7E412F6887BC006E7E3C /* NotificationsViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationsViews.swift; sourceTree = "<group>"; };
+		FA7F7E432F6887BC006E7E3C /* SalesViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SalesViews.swift; sourceTree = "<group>"; };
+		FA7F7E452F6887BC006E7E3C /* NumericTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NumericTextField.swift; sourceTree = "<group>"; };
+		FA7F7E462F6887BC006E7E3C /* SharedUI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedUI.swift; sourceTree = "<group>"; };
+		FA7F7E482F6887BC006E7E3C /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		FA7F7E4B2F6887BC006E7E3C /* Actions.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = Actions.sks; sourceTree = "<group>"; };
+		FA7F7E4C2F6887BC006E7E3C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FA7F7E4D2F6887BC006E7E3C /* GameScene.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = GameScene.sks; sourceTree = "<group>"; };
+		FA7F7E4E2F6887BC006E7E3C /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		FA7F7E4F2F6887BC006E7E3C /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		CE7115362E6F0AB000BFCB5A /* AppTemplate */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = AppTemplate;
+			sourceTree = "<group>";
+		};
+		CE9DBAB62E9014FA0065A837 /* AppsFlyer */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AppsFlyer;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -42,6 +110,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CE5F035A2E90173A004E65F1 /* AppsFlyerLib-Static in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -51,6 +120,8 @@
 		CE71152B2E6F0AB000BFCB5A = {
 			isa = PBXGroup;
 			children = (
+				FA7F7E502F6887BC006E7E3C /* FishStockFinance */,
+				CE9DBAB62E9014FA0065A837 /* AppsFlyer */,
 				CE7115A52E6F181600BFCB5A /* LaunchScreen.storyboard */,
 				CE7115362E6F0AB000BFCB5A /* AppTemplate */,
 				CE7115352E6F0AB000BFCB5A /* Products */,
@@ -74,6 +145,140 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
+		FA7F7E272F6887BC006E7E3C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				FA7F7E252F6887BC006E7E3C /* AppContext.swift */,
+				FA7F7E262F6887BC006E7E3C /* AppRootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		FA7F7E2C2F6887BC006E7E3C /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				FA7F7E282F6887BC006E7E3C /* FishStockStore.swift */,
+				FA7F7E292F6887BC006E7E3C /* NotificationManager.swift */,
+				FA7F7E2A2F6887BC006E7E3C /* PersistenceManager.swift */,
+				FA7F7E2B2F6887BC006E7E3C /* SoundManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		FA7F7E2E2F6887BC006E7E3C /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FA7F7E2D2F6887BC006E7E3C /* DomainModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FA7F7E372F6887BC006E7E3C /* static */ = {
+			isa = PBXGroup;
+			children = (
+				FA7F7E2F2F6887BC006E7E3C /* Unbounded-Black.ttf */,
+				FA7F7E302F6887BC006E7E3C /* Unbounded-Bold.ttf */,
+				FA7F7E312F6887BC006E7E3C /* Unbounded-ExtraBold.ttf */,
+				FA7F7E322F6887BC006E7E3C /* Unbounded-ExtraLight.ttf */,
+				FA7F7E332F6887BC006E7E3C /* Unbounded-Light.ttf */,
+				FA7F7E342F6887BC006E7E3C /* Unbounded-Medium.ttf */,
+				FA7F7E352F6887BC006E7E3C /* Unbounded-Regular.ttf */,
+				FA7F7E362F6887BC006E7E3C /* Unbounded-SemiBold.ttf */,
+			);
+			path = static;
+			sourceTree = "<group>";
+		};
+		FA7F7E3C2F6887BC006E7E3C /* Unbounded */ = {
+			isa = PBXGroup;
+			children = (
+				FA7F7E372F6887BC006E7E3C /* static */,
+				FA7F7E382F6887BC006E7E3C /* button.mp3 */,
+				FA7F7E392F6887BC006E7E3C /* OFL.txt */,
+				FA7F7E3A2F6887BC006E7E3C /* README.txt */,
+				FA7F7E3B2F6887BC006E7E3C /* Unbounded-VariableFont_wght.ttf */,
+			);
+			path = Unbounded;
+			sourceTree = "<group>";
+		};
+		FA7F7E3E2F6887BC006E7E3C /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				FA7F7E3D2F6887BC006E7E3C /* FeatureViewModels.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		FA7F7E402F6887BC006E7E3C /* Fish */ = {
+			isa = PBXGroup;
+			children = (
+				FA7F7E3F2F6887BC006E7E3C /* FishViews.swift */,
+			);
+			path = Fish;
+			sourceTree = "<group>";
+		};
+		FA7F7E422F6887BC006E7E3C /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				FA7F7E412F6887BC006E7E3C /* NotificationsViews.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+		FA7F7E442F6887BC006E7E3C /* Sales */ = {
+			isa = PBXGroup;
+			children = (
+				FA7F7E432F6887BC006E7E3C /* SalesViews.swift */,
+			);
+			path = Sales;
+			sourceTree = "<group>";
+		};
+		FA7F7E472F6887BC006E7E3C /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				FA7F7E452F6887BC006E7E3C /* NumericTextField.swift */,
+				FA7F7E462F6887BC006E7E3C /* SharedUI.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		FA7F7E492F6887BC006E7E3C /* Statistics */ = {
+			isa = PBXGroup;
+			children = (
+				FA7F7E482F6887BC006E7E3C /* StatisticsView.swift */,
+			);
+			path = Statistics;
+			sourceTree = "<group>";
+		};
+		FA7F7E4A2F6887BC006E7E3C /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				FA7F7E402F6887BC006E7E3C /* Fish */,
+				FA7F7E422F6887BC006E7E3C /* Notifications */,
+				FA7F7E442F6887BC006E7E3C /* Sales */,
+				FA7F7E472F6887BC006E7E3C /* Shared */,
+				FA7F7E492F6887BC006E7E3C /* Statistics */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		FA7F7E502F6887BC006E7E3C /* FishStockFinance */ = {
+			isa = PBXGroup;
+			children = (
+				FA7F7E272F6887BC006E7E3C /* App */,
+				FA7F7E2C2F6887BC006E7E3C /* Managers */,
+				FA7F7E2E2F6887BC006E7E3C /* Models */,
+				FA7F7E3C2F6887BC006E7E3C /* Unbounded */,
+				FA7F7E3E2F6887BC006E7E3C /* ViewModels */,
+				FA7F7E4A2F6887BC006E7E3C /* Views */,
+				FA7F7E4B2F6887BC006E7E3C /* Actions.sks */,
+				FA7F7E4C2F6887BC006E7E3C /* Assets.xcassets */,
+				FA7F7E4D2F6887BC006E7E3C /* GameScene.sks */,
+				FA7F7E4E2F6887BC006E7E3C /* GameScene.swift */,
+				FA7F7E4F2F6887BC006E7E3C /* GameViewController.swift */,
+			);
+			path = FishStockFinance;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -92,9 +297,11 @@
 			);
 			fileSystemSynchronizedGroups = (
 				CE7115362E6F0AB000BFCB5A /* AppTemplate */,
+				CE9DBAB62E9014FA0065A837 /* AppsFlyer */,
 			);
 			name = AppTemplate;
 			packageProductDependencies = (
+				CE5F03592E90173A004E65F1 /* AppsFlyerLib-Static */,
 			);
 			productName = AppTemplate;
 			productReference = CE7115342E6F0AB000BFCB5A /* AppTemplate.app */;
@@ -125,6 +332,7 @@
 			mainGroup = CE71152B2E6F0AB000BFCB5A;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
+				CE5F03582E90173A004E65F1 /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = CE7115352E6F0AB000BFCB5A /* Products */;
@@ -141,6 +349,21 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FA7F7E612F6887BC006E7E3C /* Actions.sks in Resources */,
+				FA7F7E622F6887BC006E7E3C /* Assets.xcassets in Resources */,
+				FA7F7E632F6887BC006E7E3C /* Unbounded-Light.ttf in Resources */,
+				FA7F7E642F6887BC006E7E3C /* Unbounded-Black.ttf in Resources */,
+				FA7F7E652F6887BC006E7E3C /* GameScene.sks in Resources */,
+				FA7F7E662F6887BC006E7E3C /* Unbounded-Regular.ttf in Resources */,
+				FA7F7E672F6887BC006E7E3C /* Unbounded-Bold.ttf in Resources */,
+				FA7F7E682F6887BC006E7E3C /* OFL.txt in Resources */,
+				FA7F7E692F6887BC006E7E3C /* Unbounded-ExtraBold.ttf in Resources */,
+				FA7F7E6A2F6887BC006E7E3C /* Unbounded-ExtraLight.ttf in Resources */,
+				FA7F7E6B2F6887BC006E7E3C /* Unbounded-VariableFont_wght.ttf in Resources */,
+				FA7F7E6C2F6887BC006E7E3C /* Unbounded-SemiBold.ttf in Resources */,
+				FA7F7E6D2F6887BC006E7E3C /* button.mp3 in Resources */,
+				FA7F7E6E2F6887BC006E7E3C /* README.txt in Resources */,
+				FA7F7E6F2F6887BC006E7E3C /* Unbounded-Medium.ttf in Resources */,
 				CE7115A62E6F181600BFCB5A /* LaunchScreen.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -152,6 +375,22 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FA7F7E512F6887BC006E7E3C /* SalesViews.swift in Sources */,
+				FA7F7E522F6887BC006E7E3C /* FeatureViewModels.swift in Sources */,
+				FA7F7E532F6887BC006E7E3C /* NumericTextField.swift in Sources */,
+				FA7F7E542F6887BC006E7E3C /* GameViewController.swift in Sources */,
+				FA7F7E552F6887BC006E7E3C /* AppRootView.swift in Sources */,
+				FA7F7E562F6887BC006E7E3C /* NotificationManager.swift in Sources */,
+				FA7F7E572F6887BC006E7E3C /* DomainModels.swift in Sources */,
+				FA7F7E582F6887BC006E7E3C /* SharedUI.swift in Sources */,
+				FA7F7E592F6887BC006E7E3C /* PersistenceManager.swift in Sources */,
+				FA7F7E5A2F6887BC006E7E3C /* AppContext.swift in Sources */,
+				FA7F7E5B2F6887BC006E7E3C /* GameScene.swift in Sources */,
+				FA7F7E5C2F6887BC006E7E3C /* SoundManager.swift in Sources */,
+				FA7F7E5D2F6887BC006E7E3C /* StatisticsView.swift in Sources */,
+				FA7F7E5E2F6887BC006E7E3C /* NotificationsViews.swift in Sources */,
+				FA7F7E5F2F6887BC006E7E3C /* FishStockStore.swift in Sources */,
+				FA7F7E602F6887BC006E7E3C /* FishViews.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -302,8 +541,9 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Fish Stock Finance";
-				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to the camera to take photos and videos.";
-				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "The app needs photo library access so you can choose a fish image.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Allow access to the camera to take photos of the fish and feed.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Allow access to the photo library to save photos of the fish and feed.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "We use this identifier to understand how users discover our app and to improve our services.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = LaunchScreen;
@@ -314,7 +554,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.stockfinance.fish;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -339,8 +579,9 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Fish Stock Finance";
-				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to the camera to take photos and videos.";
-				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "The app needs photo library access so you can choose a fish image.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Allow access to the camera to take photos of the fish and feed.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Allow access to the photo library to save photos of the fish and feed.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "We use this identifier to understand how users discover our app and to improve our services.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = LaunchScreen;
@@ -351,7 +592,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.stockfinance.fish;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -386,6 +627,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		CE5F03582E90173A004E65F1 /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AppsFlyerSDK/AppsFlyerFramework-Static";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.17.6;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CE5F03592E90173A004E65F1 /* AppsFlyerLib-Static */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CE5F03582E90173A004E65F1 /* XCRemoteSwiftPackageReference "AppsFlyerFramework-Static" */;
+			productName = "AppsFlyerLib-Static";
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = CE71152C2E6F0AB000BFCB5A /* Project object */;
 }

@@ -1,22 +1,24 @@
 import UIKit
 import SwiftUI
-
 @main
 class AppDelegate: UIResponder, UIApplicationDelegate {
 
     var window: UIWindow?
     var application: UIApplication?
 
-
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
         self.application = application
+
         showLoadingScreen()
         initApp()
+        
         return true
     }
     
     func onGameStart() {
-        let contentView = CustomHostingController(rootView: AppRootView(store: AppContext.shared.store))
+        let contentView = CustomHostingController(
+            rootView: AppRootView(store: AppContext.shared.store)
+        )
         window = UIWindow(frame: UIScreen.main.bounds)
         window?.rootViewController = contentView
 

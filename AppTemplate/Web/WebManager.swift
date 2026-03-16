@@ -7,18 +7,23 @@ public class WebManager
     static let savedUrlKey = "savedUrl"
     static var provenUrl : URL?
     
-    static func decide(finalUrl: String) async -> String {
+    static func decide(finalUrl: String) async -> String
+    {
         print("testing URL: \(finalUrl)")
-        
         let savedUrl = getSavedUrl()
-        
-        if savedUrl == "" {
-            do {
-                if try await checkInitURL(url: URL(string: finalUrl)!){
+        if savedUrl == ""
+        {
+            do
+            {
+                
+                if try await checkInitURL(url: URL(string: finalUrl)!)
+                {
                     await loadProvenURL(urlString: finalUrl)
                     trySetSavedUrl(URL(string: finalUrl)!)
                     return finalUrl
-                }else{
+                }
+                else
+                {
                     return ""
                 }
             }
@@ -26,13 +31,16 @@ public class WebManager
             {
                 return ""
             }
-        }else{
+        }
+        else
+        {
             await loadProvenURL(urlString: savedUrl)
             return savedUrl
         }
     }
     
-    static func checkUrl(url: URL) async -> Bool{
+    static func checkUrl(url: URL) async -> Bool
+    {
         do {
             var request = URLRequest(url: url)
             request.setValue(getUAgent(forWebView: false), forHTTPHeaderField: "User-Agent")
@@ -48,7 +56,9 @@ public class WebManager
             }
             
             return true
-        }catch{
+        }
+        catch
+        {
             return false
         }
     }
@@ -84,7 +94,8 @@ public class WebManager
         }
     }
     
-    static func getSavedUrl() -> String{
+    static func getSavedUrl() -> String
+    {
         let storage = UserDefaults.standard
         if let urlString = storage.string(forKey: savedUrlKey) {
                 if let url = URL(string: urlString) {
